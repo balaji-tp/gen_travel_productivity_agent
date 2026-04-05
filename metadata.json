@@ -1,0 +1,7 @@
+{
+  "name": "AI Smart Travel Logger | TraveX",
+  "description": "A comprehensive mobile travel companion for tracking trips and planning AI-powered itineraries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
